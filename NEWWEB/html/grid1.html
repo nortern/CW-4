@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1</title>
+    <link rel="stylesheet" href="../css/grid1.css">
+
+    <head>
+        <style>
+            .grid-container {
+                display: grid;
+                /* display property is set to grid or inline-grid. */
+                grid-template-columns: auto auto auto auto;
+                /* grid-template-rows: 50px 100px; */
+                background-color: #2195f383;
+                padding: 10px;
+                /* column-gap: 50px;
+            row-gap: 100px; */
+                border-radius: .5rem;
+            }
+
+            .grid-item {
+              
+
+            }
+
+            .item1 {
+                grid-column-start: 1;
+                grid-column-end: 4;
+            }
+
+            .item9 {
+                grid-row-start: 2;
+                grid-row-end: 5;
+                grid-column-start: 3;
+                grid-column-end: 5;
+            }
+            .grid-container  div{
+             background-color: rgba(255, 255, 255, .81);
+                border: 1px solid rgba(0, 0, 0, 0.8);
+                padding: 20px;
+                font-size: 30px;
+                text-align: center;
+            }
+        </style>
+    </head>
+
+<body>
+    <h1>Grid Elements</h1>
+    <div class="grid-container">
+        <div class="grid-item item1">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+        <div class="grid-item">6</div>
+        <div class="grid-item">7</div>
+        <div class="grid-item">8</div>
+        <div class="grid-item item9">9</div>
+    </div>
+</body>

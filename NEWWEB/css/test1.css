@@ -1,0 +1,17 @@
+div{
+    border: 8px solid #525252;
+    padding: 20px 80px;
+    background-color: #63adc0;
+    width: 100px;
+    color: white;
+    border-radius: 45px;
+}
+
+div:visited{
+    border: 8px solid #ffffff;
+    padding: 20px 80px;
+    background-color: #c06363;
+    width: 100px;
+    color: white;
+    border-radius: 45px;
+}

@@ -1,0 +1,141 @@
+:root {
+    --primary-color: #7F8CAA;
+    --secondary-color: #B8CFCE;
+    --text-color: #163355;
+    --text-color-white: #fff;
+    --b:#fff;
+}
+@font-face {
+    font-family:kanit;
+src: url(Kanit-Regular.ttf);
+}
+
+
+body {
+background-image: url(../images/black-cat-crossing-neon-city-street.jpg);
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+}
+body, html {
+    height: 100%;
+}
+.navbar {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background-color: var(--primary-color);
+    padding: 10px;
+    text-align: center;
+    margin: 1.2rem;
+    padding: .6rem .4rem;
+    border-radius: .4rem;
+}
+
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+*{
+    text-decoration: none;
+    font-family: kanit, sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+font-family: kanit;
+}
+
+.container {
+    width: 80%;
+    color: var(--text-color);
+    opacity: 0.8;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--b);
+}
+.border{
+    border-radius: 21234rem;
+    width: 15rem;
+    height: 15rem ;
+}
+.container_img{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 20px;
+    background-color:var(--b) ;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container_profile{
+    width: 80%;
+    margin: 0 auto;
+    opacity: 0.8;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.center{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.primary-color {
+    color: var(--primary-color);
+}
+.text-color {
+    color: var(--text-color);
+}
+.text-color-white {
+    color: var(--text-color-white );
+}
+.kanit-regular {
+  font-family: "Kanit", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.schedule-container {
+    margin: 30px auto;
+    max-width: 1200px;
+    font-family: 'Kanit', 'Mitr', sans-serif;
+}
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f7f7f7;
+}
+.schedule-table th, .schedule-table td {
+    border: 1px solid #ccc;
+    padding: 8px 4px;
+    text-align: center;
+    font-size: 14px;
+}
+.schedule-table th {
+    background: #e0e0e0;
+}
+.note {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #666;
+}
+.schedule-table th, .schedule-table td {
+    font-family: 'Kanit', 'Mitr', sans-serif;
+}
+.center.text-color-white {
+    color: var(--text-color-white);
+    font-family: 'Kanit', sans-serif;
+}
+.center.text-color {
+    color: var(--text-color);
+    font-family: 'Kanit', sans-serif;
+}   
